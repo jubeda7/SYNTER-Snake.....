@@ -1,0 +1,6 @@
+{
+  "name": "Neon Serpent",
+  "description": "A dark neon aesthetic web app combining a Music Player with AI-generated tracks and a classic Snake Game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
